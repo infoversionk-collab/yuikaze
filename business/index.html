@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#ffffff"><title>事業詳細｜合同会社YUIKAZE</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Noto+Sans+JP:wght@300;400;500;600&family=Noto+Serif+JP:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1b2a4a;--ink:#25282c;--muted:#6c7379;--gold:#9e8a6c;--cream:#f8f7f4;--line:#e6e1d8;--serif:"Noto Serif JP",serif;--sans:"Noto Sans JP",sans-serif;--en:"Cormorant Garamond",serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:var(--sans)}a{color:inherit;text-decoration:none}header{height:78px;position:sticky;top:0;z-index:5;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 clamp(20px,6vw,85px)}.logo{font:600 27px var(--en);letter-spacing:.18em;color:var(--navy)}.logo span{display:block;height:2px;width:90%;margin:1px auto;background:linear-gradient(90deg,#28c6d1,var(--gold));transform:skewY(-7deg)}.back{font-size:10px;letter-spacing:.14em;color:var(--navy)}.hero{height:min(580px,70vh);min-height:420px;position:relative;display:flex;align-items:end;padding:clamp(25px,8vw,110px);color:white;background:#26354a;overflow:hidden}.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0c1729b8,#0c172922),linear-gradient(0deg,#0c17296b,transparent 70%)}.hero-copy{position:relative;z-index:1;max-width:780px}.en{font:500 12px var(--en);letter-spacing:.24em;color:#e1cfb0}.hero h1{font:500 clamp(29px,4.5vw,54px)/1.65 var(--serif);letter-spacing:.1em;margin:16px 0}.hero p{font-size:12px;line-height:2.3;max-width:680px}.section{padding:85px clamp(22px,8vw,115px)}.eyebrow{font:12px var(--en);letter-spacing:.22em;color:var(--gold)}h2{font:500 clamp(26px,3vw,38px) var(--serif);letter-spacing:.1em;margin:12px 0 22px}.lead{font-size:12px;line-height:2.5;color:var(--muted);max-width:850px}.service-grid{max-width:1100px;margin:38px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.service{padding:28px;background:var(--cream);border:1px solid var(--line)}.service small{font:11px var(--en);letter-spacing:.18em;color:var(--gold)}.service h3{font:500 17px var(--serif);margin:14px 0}.service p{font-size:11px;line-height:2.1;color:var(--muted);margin:0}.contact{background:var(--navy);color:white;text-align:center;padding:65px 20px}.contact h2{color:white}.contact p{font-size:11px;line-height:2;color:#dce0e7}.contact a{display:inline-block;margin-top:18px;background:white;color:var(--navy);padding:15px 28px;font-size:10px;letter-spacing:.14em}.related{padding:35px 20px;text-align:center;background:var(--cream)}.related a{font-size:11px;color:var(--navy);letter-spacing:.1em}footer{padding:22px;text-align:center;font:10px var(--en);letter-spacing:.1em;color:#7c838b}
+@media(max-width:700px){header{height:66px;padding:0 18px}.logo{font-size:23px}.hero{min-height:470px;padding:25px}.hero h1{font-size:32px}.hero p{font-size:10px}.section{padding:65px 22px}.service-grid{grid-template-columns:1fr}.service{padding:22px}}
+
+.agri-gallery{display:none;background:var(--cream);padding:78px clamp(22px,8vw,115px)}
+.agri-gallery.is-visible{display:block}
+.agri-gallery-head{max-width:1100px;margin:0 auto 38px;display:grid;grid-template-columns:150px 1fr;column-gap:34px;align-items:center}.yutaka-brand{grid-column:1;grid-row:1 / span 3;margin:0;align-self:start}.yutaka-brand img{display:block;width:138px;height:138px;object-fit:contain;background:#fff;padding:10px}.agri-gallery-head .eyebrow{grid-column:2;align-self:end}.agri-gallery-head h2{grid-column:2;margin:8px 0 10px;font-size:clamp(30px,4vw,46px);line-height:1.55}.agri-gallery-head p{grid-column:2;margin:0;max-width:760px}
+.agri-gallery-head p{font-size:12px;line-height:2.2;color:var(--muted);max-width:720px}
+.agri-photo-grid{max-width:1100px;margin:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.agri-photo{margin:0;background:#fff;overflow:hidden;border:1px solid var(--line)}
+.agri-photo img{display:block;width:100%;height:230px;object-fit:cover;transition:transform .6s}
+.agri-photo:hover img{transform:scale(1.035)}
+.agri-photo figcaption{padding:13px 15px;font:500 12px/1.8 var(--serif);color:var(--ink)}
+.agri-photo figcaption small{display:block;font:10px var(--en);letter-spacing:.14em;color:var(--gold);margin-bottom:4px}
+@media(max-width:850px){.agri-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.agri-photo img{height:190px}}
+@media(max-width:520px){.agri-gallery{padding:60px 16px}.agri-gallery-head{display:block;margin-bottom:28px}.yutaka-brand{margin-bottom:24px}.yutaka-brand img{width:108px;height:108px}.agri-gallery-head h2{font-size:29px;line-height:1.6}.agri-photo-grid{gap:10px}.agri-photo img{height:145px}.agri-photo figcaption{padding:10px;font-size:11px}}
+
+.suit-gallery .agri-gallery-head{display:block;max-width:1100px;margin:0 auto 38px}
+.suit-gallery .agri-gallery-head h2{margin:10px 0 14px;font-size:clamp(28px,3.8vw,42px)}
+.suit-gallery .agri-gallery-head p{max-width:780px}
+
+.rakubure-panel{display:none;background:#f7f8fb;padding:76px clamp(22px,8vw,115px)}
+.rakubure-panel.is-visible{display:block}
+.rakubure-inner{max-width:1100px;margin:auto;display:grid;grid-template-columns:minmax(220px,330px) 1fr;gap:clamp(28px,5vw,68px);align-items:center}
+.rakubure-logo-wrap{background:#fff;padding:18px;box-shadow:0 14px 45px #172b4d12}
+.rakubure-logo-wrap img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain}
+.rakubure-copy .eyebrow{margin-bottom:12px}
+.rakubure-copy h2{font-size:clamp(28px,3.4vw,40px);line-height:1.55;margin:10px 0 18px}
+.rakubure-copy p{font-size:12px;line-height:2.35;color:var(--muted);max-width:680px}
+.rakubure-note{margin-top:20px;padding:15px 18px;border-left:3px solid #168be8;background:#fff;font-size:11px;line-height:2;color:var(--muted)}
+.rakubure-link{display:inline-flex;align-items:center;gap:18px;margin-top:24px;padding:15px 23px;background:var(--navy);color:#fff!important;font-size:11px;letter-spacing:.08em;transition:opacity .2s}
+.rakubure-link:hover{opacity:.82}
+@media(max-width:700px){.rakubure-panel{padding:58px 22px}.rakubure-inner{grid-template-columns:1fr;gap:26px}.rakubure-logo-wrap{max-width:230px;margin:auto}.rakubure-copy h2{font-size:27px}.rakubure-link{width:100%;justify-content:space-between}}
+
+/* Cleaning gallery: quiet, editorial art-gallery layout */
+.cleaning-gallery{background:#fbfaf8;padding-top:96px;padding-bottom:110px}
+.cleaning-gallery .agri-gallery-head{display:block;max-width:1120px;margin:0 auto 54px;text-align:left}
+.cleaning-gallery .agri-gallery-head .eyebrow{font:500 11px var(--en);letter-spacing:.25em;color:var(--gold)}
+.cleaning-gallery .agri-gallery-head h2{margin:13px 0 16px;font-size:clamp(30px,4vw,48px);font-weight:400;letter-spacing:.08em;line-height:1.5}
+.cleaning-gallery .agri-gallery-head p{max-width:660px;font-size:12px;line-height:2.3;color:var(--muted)}
+.cleaning-gallery .agri-photo-grid{max-width:1120px;margin:0 auto;display:block;columns:3;column-gap:28px}
+.cleaning-gallery .agri-photo{display:inline-block;width:100%;margin:0 0 34px;padding:0;background:transparent;border:0;break-inside:avoid;overflow:hidden}
+.cleaning-gallery .agri-photo img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;transition:transform .7s ease,filter .7s ease}
+.cleaning-gallery .agri-photo:hover img{transform:scale(1.025);filter:brightness(.97)}
+.cleaning-gallery .agri-photo figcaption{padding:13px 0 0;margin-top:0;border-top:1px solid #dcd6cc;background:transparent;font:400 12px/2 var(--serif);color:var(--ink)}
+.cleaning-gallery .agri-photo figcaption small{display:block;margin:0 0 5px;font:500 10px var(--en);letter-spacing:.2em;color:var(--gold)}
+@media(max-width:850px){.cleaning-gallery .agri-photo-grid{columns:2;column-gap:20px}.cleaning-gallery .agri-photo{margin-bottom:28px}}
+@media(max-width:520px){.cleaning-gallery{padding:64px 20px 76px}.cleaning-gallery .agri-gallery-head{margin-bottom:32px}.cleaning-gallery .agri-gallery-head h2{font-size:28px}.cleaning-gallery .agri-photo-grid{columns:2;column-gap:12px}.cleaning-gallery .agri-photo{margin-bottom:22px}.cleaning-gallery .agri-photo figcaption{font-size:10px;line-height:1.8;padding-top:9px}.cleaning-gallery .agri-photo figcaption small{font-size:9px}}
+@media(max-width:360px){.cleaning-gallery .agri-photo-grid{columns:1}}
+
+
+/* YUTAKA photo journal: gallery layout */
+.agri-gallery:not(.cleaning-gallery):not(.suit-gallery){background:#f8f7f4;padding:82px clamp(22px,8vw,115px) 100px}
+.agri-gallery:not(.cleaning-gallery):not(.suit-gallery) .agri-gallery-head{display:block;max-width:1120px;margin:0 auto 48px}
+.agri-gallery:not(.cleaning-gallery):not(.suit-gallery) .agri-gallery-head .yutaka-brand{display:none}
+.agri-gallery:not(.cleaning-gallery):not(.suit-gallery) .agri-gallery-head .eyebrow{font:500 11px var(--en);letter-spacing:.25em;color:var(--gold)}
+.agri-gallery:not(.cleaning-gallery):not(.suit-gallery) .agri-gallery-head h2{margin:13px 0 15px;font-size:clamp(30px,4vw,46px);font-weight:400;letter-spacing:.08em;line-height:1.5}
+.agri-gallery:not(.cleaning-gallery):not(.suit-gallery) .agri-gallery-head p{max-width:700px;font-size:12px;line-height:2.3;color:var(--muted)}
+.agri-gallery:not(.cleaning-gallery):not(.suit-gallery) .agri-photo-grid{max-width:1120px;margin:0 auto;display:block;columns:3;column-gap:28px}
+.agri-gallery:not(.cleaning-gallery):not(.suit-gallery) .agri-photo{display:inline-block;width:100%;margin:0 0 34px;padding:0;background:transparent;border:0;break-inside:avoid;overflow:hidden}
+.agri-gallery:not(.cleaning-gallery):not(.suit-gallery) .agri-photo img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;transition:transform .7s ease,filter .7s ease}
+.agri-gallery:not(.cleaning-gallery):not(.suit-gallery) .agri-photo:hover img{transform:scale(1.025);filter:brightness(.97)}
+.agri-gallery:not(.cleaning-gallery):not(.suit-gallery) .agri-photo figcaption{padding:13px 0 0;margin-top:0;border-top:1px solid #dcd6cc;background:transparent;font:400 12px/2 var(--serif);color:var(--ink)}
+.agri-gallery:not(.cleaning-gallery):not(.suit-gallery) .agri-photo figcaption small{display:block;margin:0 0 5px;font:500 10px var(--en);letter-spacing:.2em;color:var(--gold)}
+.yutaka-instagram{display:inline-flex;align-items:center;gap:13px;margin-top:22px;padding:10px 18px 10px 10px;border:1px solid #ded8ce;background:#fff;color:var(--ink);transition:background .25s,border-color .25s}
+.yutaka-instagram:hover{background:#f1eee8;border-color:#bcae98}
+.yutaka-instagram img{width:48px;height:48px;object-fit:contain;border-radius:50%;background:#fff}
+.yutaka-instagram span{display:block;font-size:12px;letter-spacing:.04em}
+.yutaka-instagram span small{display:block;margin-bottom:4px;font:500 9px var(--en);letter-spacing:.18em;color:var(--gold)}
+.yutaka-instagram span b{margin-left:8px;font-weight:400}
+@media(max-width:850px){.agri-gallery:not(.cleaning-gallery):not(.suit-gallery) .agri-photo-grid{columns:2;column-gap:20px}.agri-gallery:not(.cleaning-gallery):not(.suit-gallery) .agri-photo{margin-bottom:28px}}
+@media(max-width:520px){.agri-gallery:not(.cleaning-gallery):not(.suit-gallery){padding:64px 20px 76px}.agri-gallery:not(.cleaning-gallery):not(.suit-gallery) .agri-gallery-head{margin-bottom:32px}.agri-gallery:not(.cleaning-gallery):not(.suit-gallery) .agri-gallery-head h2{font-size:28px}.agri-gallery:not(.cleaning-gallery):not(.suit-gallery) .agri-photo-grid{columns:2;column-gap:12px}.agri-gallery:not(.cleaning-gallery):not(.suit-gallery) .agri-photo{margin-bottom:22px}.agri-gallery:not(.cleaning-gallery):not(.suit-gallery) .agri-photo figcaption{font-size:10px;line-height:1.8;padding-top:9px}.agri-gallery:not(.cleaning-gallery):not(.suit-gallery) .agri-photo figcaption small{font-size:9px}.yutaka-instagram{margin-top:18px}}
+@media(max-width:360px){.agri-gallery:not(.cleaning-gallery):not(.suit-gallery) .agri-photo-grid{columns:1}}
+
+</style></head><body>
+<header><a class="logo" href="../index.html">YUIKAZE<span></span></a><a class="back" href="../index.html#business">← BUSINESS INDEX</a></header>
+<main><section class="hero"><img id="heroImage" src="../assets/images/business-career.png" alt=""><div class="hero-copy"><div class="en" id="businessEn"></div><h1 id="businessTitle"></h1><p id="businessLead"></p></div></section>
+<section class="section"><div class="eyebrow">ABOUT THIS BUSINESS</div><h2 id="sectionTitle"></h2><p class="lead" id="businessDesc"></p><div class="service-grid" id="serviceGrid"></div></section>
+
+<section class="rakubure-panel" id="rakuburePanel" aria-label="書類生成システム 楽ブレ">
+  <div class="rakubure-inner">
+    <div class="rakubure-logo-wrap"><img src="../assets/images/rakubure-logo.webp" alt="楽ブレ ロゴ" loading="lazy"></div>
+    <div class="rakubure-copy">
+      <div class="eyebrow">DOCUMENT GENERATION SYSTEM</div>
+      <h2>書類作成を、もっと簡単に。</h2>
+      <p><strong>楽ブレ</strong>は、人材紹介会社向けの書類生成システムです。履歴書・職務経歴書などのPDFや面談内容を活用し、履歴書・職務経歴書・推薦状・BPOスキルシートの作成業務を効率化します。</p>
+      <p>書類作成にかかる時間を減らし、候補者や企業と向き合う時間を増やす。人材紹介の現場に寄り添った業務支援を目指しています。</p>
+      <div class="rakubure-note">現在、求職者向けの書類生成システムも開発中です。今後も利用者の声を取り入れながら、機能の拡充を進めていきます。</div>
+      <a class="rakubure-link" href="https://infoversionk-collab.github.io/rakubure-hp/" target="_blank" rel="noopener noreferrer">楽ブレの詳細を見る <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</section>
+
+
+<section class="agri-gallery cleaning-gallery" id="cleaningGallery" aria-label="清掃・ハウスクリーニングの施工写真">
+<div class="agri-gallery-head"><div class="eyebrow">CLEANING PHOTO JOURNAL</div><h2>清潔な空間から、心地よい毎日へ。</h2><p>浴室・キッチン・トイレ・洗面所・窓まわりなど、住まいのさまざまな場所を丁寧に整えます。実際の清掃現場や設備の写真をご紹介します。</p></div>
+<div class="agri-photo-grid">
+<figure class="agri-photo"><img src="../assets/images/cleaning-gallery-01.webp" alt="BATHROOMの清掃・設備写真" loading="lazy"><figcaption><small>01 / BATHROOM</small>毎日使う浴室を、清潔で心地よい空間に。</figcaption></figure><figure class="agri-photo"><img src="../assets/images/cleaning-gallery-02.webp" alt="ROOMの清掃・設備写真" loading="lazy"><figcaption><small>02 / ROOM</small>新しい暮らしを迎える、整った住空間。</figcaption></figure><figure class="agri-photo"><img src="../assets/images/cleaning-gallery-03.webp" alt="WASHROOMの清掃・設備写真" loading="lazy"><figcaption><small>03 / WASHROOM</small>水まわりの細かな部分まで丁寧に。</figcaption></figure><figure class="agri-photo"><img src="../assets/images/cleaning-gallery-04.webp" alt="KITCHENの清掃・設備写真" loading="lazy"><figcaption><small>04 / KITCHEN</small>キッチンまわりを、気持ちよく使える状態へ。</figcaption></figure><figure class="agri-photo"><img src="../assets/images/cleaning-gallery-05.webp" alt="TOILETの清掃・設備写真" loading="lazy"><figcaption><small>05 / TOILET</small>清潔さが伝わる、すっきりとしたトイレに。</figcaption></figure><figure class="agri-photo"><img src="../assets/images/cleaning-gallery-06.webp" alt="DETAIL CLEANINGの清掃・設備写真" loading="lazy"><figcaption><small>06 / DETAIL CLEANING</small>見落としやすい場所にも、ひと手間を。</figcaption></figure><figure class="agri-photo"><img src="../assets/images/cleaning-gallery-07.webp" alt="MIRRORの清掃・設備写真" loading="lazy"><figcaption><small>07 / MIRROR</small>鏡や洗面まわりも、明るく清潔に。</figcaption></figure><figure class="agri-photo"><img src="../assets/images/cleaning-gallery-08.webp" alt="KITCHEN DETAILの清掃・設備写真" loading="lazy"><figcaption><small>08 / KITCHEN DETAIL</small>毎日使う設備を、細部まで整える。</figcaption></figure><figure class="agri-photo"><img src="../assets/images/cleaning-gallery-09.webp" alt="WINDOW & SASHの清掃・設備写真" loading="lazy"><figcaption><small>09 / WINDOW & SASH</small>窓・サッシまで、丁寧に仕上げる。</figcaption></figure><figure class="agri-photo"><img src="../assets/images/cleaning-gallery-10.webp" alt="TOILET DETAILの清掃・設備写真" loading="lazy"><figcaption><small>10 / TOILET DETAIL</small>細部まで配慮した、安心できる仕上がり。</figcaption></figure></div></section><section class="agri-gallery" id="agricultureGallery" aria-label="豊-YUTAKA-の活動写真">
+<div class="agri-gallery-head"><div class="yutaka-brand"><img src="../assets/images/yutaka-logo.webp" alt="豊 -YUTAKA- ロゴ"></div><div class="eyebrow">YUTAKA PHOTO JOURNAL</div><h2>農と、食と、人のつながり。</h2><p>農業コミュニティ-YUTAKA-の運営を通じて生まれる、畑での作業、地域の人々との交流、育った野菜や食の風景。日々の活動を写真でご紹介します。</p>
+<a class="yutaka-instagram" href="https://www.instagram.com/yutaka_01417?lqvp=MXJhNjFuNWcydnljMA%3D%3D&amp;utm_source=qr" target="_blank" rel="noopener noreferrer" aria-label="豊-YUTAKA- Instagramを開く">
+<img src="../assets/images/yutaka-logo.webp" alt="" loading="lazy">
+<span><small>FOLLOW OUR JOURNEY</small>Instagramで活動を見る <b aria-hidden="true">↗</b></span>
+</a>
+</div>
+<div class="agri-photo-grid">
+<figure class="agri-photo"><img src="../assets/images/yutaka-hero-team.jpg" alt="豊-YUTAKA-の農作業メンバー" loading="lazy"><figcaption><small>01 / YUTAKA TEAM</small>自然の中で、ともに育てる。</figcaption></figure>
+<figure class="agri-photo"><img src="../assets/images/yutaka-fieldwork-team-close.jpg" alt="畑で作業するメンバー" loading="lazy"><figcaption><small>02 / FIELD WORK</small>土に触れ、手を動かす。</figcaption></figure>
+<figure class="agri-photo"><img src="../assets/images/yutaka-founder-field.jpg" alt="農地で活動するメンバー" loading="lazy"><figcaption><small>03 / FARM LIFE</small>一つひとつの畑と向き合う。</figcaption></figure>
+<figure class="agri-photo"><img src="../assets/images/yutaka-harvest.jpg" alt="農作業で育てた野菜" loading="lazy"><figcaption><small>04 / HARVEST</small>育てる喜び、収穫する喜び。</figcaption></figure>
+<figure class="agri-photo"><img src="../assets/images/yutaka-market-booth.jpg" alt="豊-YUTAKA-の野菜販売ブース" loading="lazy"><figcaption><small>05 / LOCAL MARKET</small>地域の人へ、畑の恵みを届ける。</figcaption></figure>
+<figure class="agri-photo"><img src="../assets/images/yutaka-market-vegetables.jpg" alt="販売する新鮮な野菜" loading="lazy"><figcaption><small>06 / VEGETABLES</small>旬の野菜を食卓へ。</figcaption></figure>
+<figure class="agri-photo"><img src="../assets/images/yutaka-potato-harvest.jpg" alt="収穫したじゃがいも" loading="lazy"><figcaption><small>07 / POTATO HARVEST</small>土の中から現れる、収穫の恵み。</figcaption></figure>
+<figure class="agri-photo"><img src="../assets/images/yutaka-purple-potato.jpg" alt="断面が紫色のじゃがいも" loading="lazy"><figcaption><small>08 / UNIQUE HARVEST</small>畑で出会う、個性豊かな野菜。</figcaption></figure>
+<figure class="agri-photo"><img src="../assets/images/yutaka-vegetables.jpg" alt="豊-YUTAKA-で育てた野菜" loading="lazy"><figcaption><small>09 / FARM PRODUCE</small>自然の恵みを、次のつながりへ。</figcaption></figure>
+
+<figure class="agri-photo"><img src="../assets/images/yutaka-rice-planting-wide.webp" alt="田植えをする参加メンバー" loading="lazy"><figcaption><small>10 / RICE PLANTING</small>仲間と一緒に、田んぼに苗を植える。</figcaption></figure>
+<figure class="agri-photo"><img src="../assets/images/yutaka-rice-planting-1.webp" alt="田植え作業の様子" loading="lazy"><figcaption><small>11 / HANDS IN THE FIELD</small>一株ずつ、丁寧に手を動かす。</figcaption></figure>
+<figure class="agri-photo"><img src="../assets/images/yutaka-rice-planting-2.webp" alt="田植えに取り組む参加者" loading="lazy"><figcaption><small>12 / COMMUNITY FARMING</small>世代や立場を越えて、農を楽しむ。</figcaption></figure>
+<figure class="agri-photo"><img src="../assets/images/yutaka-rice-drying.webp" alt="刈り取った稲を干す作業" loading="lazy"><figcaption><small>13 / RICE HARVEST</small>実りの季節、稲を干してお米を届ける。</figcaption></figure>
+<figure class="agri-photo"><img src="../assets/images/yutaka-rice-harvest.webp" alt="稲刈り後の田んぼでの集合写真" loading="lazy"><figcaption><small>14 / HARVEST DAY</small>みんなで迎える、収穫のよろこび。</figcaption></figure>
+<figure class="agri-photo"><img src="../assets/images/yutaka-ricefield.webp" alt="緑に囲まれた田んぼの風景" loading="lazy"><figcaption><small>15 / RICE FIELD</small>自然と向き合う、豊かな田園風景。</figcaption></figure>
+<figure class="agri-photo"><img src="../assets/images/yutaka-vegetables-fresh.webp" alt="収穫した新鮮な野菜" loading="lazy"><figcaption><small>16 / FRESH VEGETABLES</small>畑で育った、色とりどりの恵み。</figcaption></figure>
+<figure class="agri-photo"><img src="../assets/images/yutaka-yellow-zucchini.webp" alt="収穫した黄色と緑色のズッキーニ" loading="lazy"><figcaption><small>17 / SEASONAL HARVEST</small>季節ごとの野菜を、食卓へ。</figcaption></figure>
+
+</div></section>
+<section class="agri-gallery suit-gallery" id="suitGallery" aria-label="オーダースーツの生地と仕立て">
+<div class="agri-gallery-head"><div class="eyebrow">ORDER SUIT COLLECTION</div><h2>生地から、細部まで。自分だけの一着へ。</h2><p>生地の色柄、ボタン、裏地、仕立てのディテール。選ぶ楽しさと、細部までこだわるオーダースーツの魅力を写真でご紹介します。</p></div>
+<div class="agri-photo-grid">
+<figure class="agri-photo"><img src="../assets/images/suit-full-detail.webp" alt="仕立て上がったオーダースーツの全体" loading="lazy"><figcaption><small>01 / FINISHED SUIT</small>細部までこだわった、自分だけの一着。</figcaption></figure>
+<figure class="agri-photo"><img src="../assets/images/suit-detail-1.webp" alt="スーツのラペルとネクタイのディテール" loading="lazy"><figcaption><small>02 / STYLING</small>装いを引き立てるディテール。</figcaption></figure>
+<figure class="agri-photo"><img src="../assets/images/suit-detail-2.webp" alt="スーツ生地と仕立てのディテール" loading="lazy"><figcaption><small>03 / TAILORING</small>仕立ての美しさを、細部に。</figcaption></figure>
+<figure class="agri-photo"><img src="../assets/images/suit-detail-3.webp" alt="オーダースーツの裏地と縫製" loading="lazy"><figcaption><small>04 / INNER DETAIL</small>見えない部分にも、自分らしさを。</figcaption></figure>
+<figure class="agri-photo"><img src="../assets/images/suit-fabric-1.webp" alt="オーダースーツの生地サンプル" loading="lazy"><figcaption><small>05 / FABRIC SELECTION</small>質感と色合いから選ぶ生地。</figcaption></figure>
+<figure class="agri-photo"><img src="../assets/images/suit-fabric-navy.webp" alt="ネイビー系のスーツ生地" loading="lazy"><figcaption><small>06 / NAVY TONE</small>落ち着きと品格を感じるネイビー。</figcaption></figure>
+<figure class="agri-photo"><img src="../assets/images/suit-fabric-green.webp" alt="グリーン系のスーツ生地" loading="lazy"><figcaption><small>07 / COLOR VARIATION</small>個性を楽しむカラーセレクション。</figcaption></figure>
+<figure class="agri-photo"><img src="../assets/images/suit-fabric-patterns.webp" alt="柄入りのスーツ生地サンプル" loading="lazy"><figcaption><small>08 / PATTERN</small>柄で広がる、自分らしいスタイル。</figcaption></figure>
+<figure class="agri-photo"><img src="../assets/images/suit-buttons.webp" alt="オーダースーツ用のボタン見本" loading="lazy"><figcaption><small>09 / BUTTONS</small>ボタンひとつにも、こだわりを。</figcaption></figure>
+</div></section>
+<section class="contact"><div class="eyebrow">CONTACT</div><h2>まずはお気軽にご相談ください。</h2><p>サービス内容やご依頼について、お問い合わせをお待ちしております。</p><a id="contactLink" href="mailto:info@yuikaze.net">お問い合わせ　→</a></section><section class="related"><a href="../index.html#business">← 事業一覧へ戻る</a></section></main><footer>© 2026 YUIKAZE LLC. ALL RIGHTS RESERVED.</footer>
+<script>
+const data={
+people:{title:"人材育成・採用支援",en:"PEOPLE & CAREER",image:"business-career.png",lead:"人と組織の可能性を、育てる。",desc:"人材の育成、職業適性や能力開発に関する教育・カウンセリング、採用活動の支援を通じて、一人ひとりと組織の成長を支えます。",services:[["人材育成・能力開発","一人ひとりの強みや課題に向き合い、成長につながる学びや能力開発を支援します。"],["職業適性・キャリア支援","適性や希望を整理し、自分らしいキャリアを考えるための相談・カウンセリングを行います。"],["採用活動の支援","企業の採用課題を整理し、採用活動や人材との出会いを支援します。"]]},
+marketing:{title:"マーケティング・経営支援",en:"MARKETING & MANAGEMENT",image:"digital-hero-visual.jpg",lead:"情報を読み解き、次の一手へ。",desc:"経営コンサルティング、マーケティング・リサーチ、経営情報の調査・収集・分析・提供を通じて、事業の課題整理と成長を支援します。",services:[["経営コンサルティング","経営課題や事業の状況を整理し、方針や改善に向けた検討を支援します。"],["マーケティング・リサーチ","市場や顧客に関する情報を調査・収集・分析し、施策づくりに役立つ情報を提供します。"],["情報活用・業務支援","情報の収集・分析・管理・処理や情報提供サービスを通じて、事業活動を支援します。"]]},
+cleaning:{title:"清掃・ハウスクリーニング",en:"CLEANING & HOUSEKEEPING",image:"cleaning-new-bathroom.jpg",lead:"空間を整え、心地よい毎日へ。",desc:"住まいの水まわりや各所、店舗・事務所などの清掃を通じて、清潔で快適な空間づくりを支えます。",services:[["住まい全体のクリーニング","キッチン・浴室・洗面所・トイレから窓・サッシ・床まで、ご希望に合わせて丁寧に清掃します。"],["法人・事業者向け清掃","店舗・事務所など、施設の用途や利用状況に合わせた清掃についてご相談を承ります。"],["水まわりの清掃","浴室・キッチン・洗面所・トイレなど、日常のお手入れでは落としにくい汚れにも対応します。"]]},
+agriculture:{title:"農業・地域コミュニティ",en:"AGRICULTURE & COMMUNITY",image:"yutaka-hero-team.jpg",lead:"自然と人をつなぎ、地域の未来を育てる。",desc:"農業コミュニティ-YUTAKA-の運営を中心に、畑での農作業や農産物との出会い、地域の人々との交流を通じて、人と自然、人と人がつながる機会を育みます。",services:[["農業コミュニティ-YUTAKA-の運営","農と食を通じて人と人がつながり、学び合えるコミュニティを運営します。"],["農業・農産物の取り組み","自然環境や地域とのつながりを大切にしながら、農業に関する活動に取り組みます。"],["体験・交流の機会づくり","農業体験や地域イベントなど、人々が集い、学び合う場づくりを目指します。"],["地域・事業者との連携","地域の方々や事業者との協力を通じて、地域の魅力や可能性を育てます。"]]},
+suit:{title:"イージーオーダースーツの販売",en:"EASY ORDER SUIT",image:"suit-hero-new.jpg",lead:"自分らしさを纏う、一着との出会い。",desc:"体型や好み、着用シーンに合わせたイージーオーダースーツをご提案。生地やデザインを選ぶ楽しさと、自分に合う一着との出会いをお届けします。",services:[["イージーオーダースーツ","体型や好みに合わせてサイズ・シルエットを調整し、自分に合った一着をご提案します。"],["生地・デザインのご提案","生地や色柄、裏地・ボタンなどを選び、用途や好みに合わせたスタイルをご提案します。"],["採寸・ご購入相談","着用シーンやご予算を伺いながら、採寸からご購入まで丁寧にサポートします。"]]}
+};
+const params=new URLSearchParams(location.search),key=params.get("id")||"people",item=data[key]||data.people;
+document.title=item.title+"｜合同会社YUIKAZE";
+if(key==="marketing"){document.getElementById("rakuburePanel").classList.add("is-visible");}if(key==="cleaning"){document.getElementById("cleaningGallery").classList.add("is-visible");}if(key==="agriculture"){document.getElementById("agricultureGallery").classList.add("is-visible");}if(key==="suit"){document.getElementById("suitGallery").classList.add("is-visible");}
+document.getElementById("heroImage").src="../assets/images/"+item.image;document.getElementById("heroImage").alt=item.title;
+document.getElementById("businessEn").textContent=item.en;document.getElementById("businessTitle").textContent=item.title;document.getElementById("businessLead").textContent=item.lead;document.getElementById("sectionTitle").textContent=item.lead;document.getElementById("businessDesc").textContent=item.desc;
+document.getElementById("contactLink").href="mailto:info@yuikaze.net?subject="+encodeURIComponent(item.title+"について");
+document.getElementById("serviceGrid").innerHTML=item.services.map((s,i)=>`<article class="service"><small>${String(i+1).padStart(2,"0")} / SERVICE</small><h3>${s[0]}</h3><p>${s[1]}</p></article>`).join("");
+</script></body></html>

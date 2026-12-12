@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff"><meta name="description" content="合同会社YUIKAZE。人と人を紡ぎ、未来を創る。">
+<title>合同会社YUIKAZE｜人と人を紡ぎ、未来を創る。</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500;600&family=Noto+Serif+JP:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1b2a4a;--ink:#25282c;--muted:#6c7379;--gold:#9e8a6c;--cream:#f8f7f4;--line:#e6e1d8;--serif:"Noto Serif JP",serif;--sans:"Noto Sans JP",sans-serif;--en:"Cormorant Garamond",serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}body{margin:0;color:var(--ink);font-family:var(--sans);font-weight:400}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}.topline{height:3px;background:linear-gradient(90deg,var(--navy),var(--gold),#d9c8a9)}
+header{position:fixed;z-index:20;top:3px;left:0;right:0;height:78px;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(20px,6vw,85px);background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid #1b2a4a12;transition:.3s}header.scrolled{height:68px;box-shadow:0 8px 30px #1b2a4a0c}
+.logo{font:600 27px var(--en);letter-spacing:.18em;color:var(--navy);white-space:nowrap}.logo span{display:block;height:2px;width:90%;margin:1px auto 0;background:linear-gradient(90deg,#28c6d1,var(--gold));transform:skewY(-7deg)}
+.nav{display:flex;gap:clamp(17px,3vw,42px);align-items:center}.nav a{font-size:10px;letter-spacing:.14em;color:#4a5056}.nav a:hover{color:var(--gold)}
+.menu{width:44px;height:44px;border:1px solid var(--line);background:#fff;display:grid;place-content:center;gap:6px}.menu i{display:block;width:18px;height:1px;background:var(--navy)}
+.hero{height:min(780px,90vh);min-height:610px;margin-top:81px;position:relative;overflow:hidden;background:#253449;color:white}.hero-bg{position:absolute;inset:0;opacity:0;transition:opacity 1.1s}.hero-bg.active{opacity:1}.hero-bg img{width:100%;height:100%;object-fit:cover;animation:zoom 8s ease both}.hero-bg:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0b1728a8,#0b172822 75%),linear-gradient(0deg,#0b172850,transparent 55%)}@keyframes zoom{from{transform:scale(1)}to{transform:scale(1.08)}}
+.hero-copy{position:absolute;z-index:2;left:clamp(25px,10vw,145px);top:48%;transform:translateY(-40%);max-width:700px}.en{font:500 12px var(--en);letter-spacing:.25em;color:#e0cfb0}.hero h1{font:500 clamp(35px,5.3vw,67px)/1.7 var(--serif);letter-spacing:.12em;margin:22px 0}.hero p{font-size:12px;line-height:2.3;letter-spacing:.08em;color:#f2f2f0}.cta{display:inline-flex;align-items:center;gap:30px;border:1px solid #ffffffa6;padding:15px 23px;margin-top:25px;font-size:10px;letter-spacing:.15em;transition:.3s}.cta:hover{background:white;color:var(--navy)}.hero-tools{position:absolute;z-index:3;left:clamp(25px,10vw,145px);bottom:43px;display:flex;align-items:center;gap:13px}.hero-tools button{width:36px;height:36px;border:1px solid #ffffffa6;border-radius:50%;background:transparent;color:#fff}.hero-tools span{font:12px var(--en);letter-spacing:.12em}.hero-tools b{color:#e2d0ae}.hero-caption{position:absolute;z-index:2;right:7vw;bottom:48px;text-align:right}.hero-caption small{font:11px var(--en);letter-spacing:.2em;color:#e4d3b5}.hero-caption strong{display:block;font:400 16px var(--serif);margin-top:8px;letter-spacing:.12em}
+.section{padding:100px clamp(22px,8vw,115px)}.section-title{text-align:center;margin-bottom:48px}.section-title .en{color:var(--gold)}.section-title h2{font:500 clamp(26px,3vw,39px) var(--serif);letter-spacing:.12em;margin:12px 0}.section-title p{font-size:11px;color:var(--muted);line-height:2}
+.quick{background:var(--cream);padding:28px 7vw}.quick-inner{max-width:1180px;margin:auto;display:grid;grid-template-columns:1.2fr repeat(5,1fr);align-items:center}.quick-title strong{font:500 16px var(--serif);display:block;margin-top:7px}.quick-link{border-left:1px solid #ded8ce;min-height:70px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;font-size:10px;transition:.2s}.quick-link:hover{background:#fff}.quick-link b{font-size:20px;color:var(--gold);font-weight:400}
+.business{background:white}.intro-row{max-width:1180px;margin:0 auto 32px;display:flex;justify-content:space-between;align-items:end}.intro-row h2{font:500 clamp(28px,3vw,40px) var(--serif);letter-spacing:.1em;margin:8px 0}.intro-row p{font-size:11px;line-height:2;color:var(--muted)}.business-list{max-width:1180px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:17px}
+.biz{min-height:218px;border:1px solid var(--line);display:grid;grid-template-columns:43% 57%;overflow:hidden;transition:.3s}.biz:hover{box-shadow:0 16px 36px #1b2a4a12;transform:translateY(-3px)}.biz img{width:100%;height:100%;min-height:218px;object-fit:cover;transition:.7s}.biz:hover img{transform:scale(1.05)}.biz-copy{padding:23px;display:flex;flex-direction:column;justify-content:center}.biz-copy small{font:11px var(--en);letter-spacing:.16em;color:var(--gold)}.biz-copy h3{font:500 17px/1.6 var(--serif);margin:10px 0}.biz-copy p{font-size:10px;line-height:2;color:var(--muted);margin:0}.more{margin-top:15px;font:10px var(--en);letter-spacing:.15em;color:var(--navy)}.more b{color:var(--gold);margin-left:12px;font-size:16px}
+.about{background:var(--cream);display:grid;grid-template-columns:1fr 1fr;gap:8vw;align-items:center}.about h2{font:500 clamp(30px,3.6vw,46px)/1.75 var(--serif);letter-spacing:.1em;margin:15px 0 24px}.about h2 span{color:var(--gold)}.about p{font-size:12px;line-height:2.4;color:var(--muted)}.about-images{position:relative;padding:0 0 45px 35px}.about-images img:first-child{width:88%;height:390px;object-fit:cover}.about-images img:last-child{position:absolute;right:0;bottom:0;width:48%;height:210px;object-fit:cover;border:8px solid var(--cream)}
+.values{background:#fff}.value-grid{max-width:1100px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}.value{padding:28px;border:0;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:white;text-align:left;transition:.25s}.value:hover{background:var(--cream)}.value b{font-size:23px;color:var(--gold);font-weight:400}.value h3{font:500 16px var(--serif);margin:12px 0}.value p{font-size:10px;line-height:1.9;color:var(--muted)}
+.gallery{background:var(--cream)}.gallery-grid{max-width:1100px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.gallery-item{background:white}.gallery-item img{width:100%;height:210px;object-fit:cover}.gallery-item div{padding:16px}.gallery-item small{font:10px var(--en);letter-spacing:.15em;color:var(--gold)}.gallery-item h3{font:500 14px var(--serif);margin:8px 0}
+.contact{padding:85px 20px;text-align:center}.contact h2{font:500 clamp(27px,3.5vw,42px) var(--serif);letter-spacing:.1em}.contact p{font-size:11px;color:var(--muted);line-height:2}.contact a{display:inline-block;margin-top:22px;background:var(--navy);color:white;padding:16px 30px;font-size:10px;letter-spacing:.15em}
+footer{background:#17243c;color:#fff;padding:48px clamp(24px,8vw,110px) 22px}.foot-top{display:flex;justify-content:space-between;gap:30px;padding-bottom:35px}.foot-brand{font:600 25px var(--en);letter-spacing:.18em}.foot-brand small{display:block;font:11px var(--serif);letter-spacing:.12em;color:#e1d1b3;margin-top:12px}.foot-links{display:flex;gap:25px;flex-wrap:wrap}.foot-links a{font-size:10px;color:#dce0e7}.copyright{border-top:1px solid #ffffff28;padding-top:17px;font:10px var(--en);letter-spacing:.1em;color:#bdc5d0}
+.drawer{position:fixed;z-index:30;inset:0 0 0 auto;width:min(440px,100%);background:white;padding:110px 9% 35px;transform:translateX(105%);transition:.4s;box-shadow:-15px 0 45px #14223b20}.drawer.open{transform:none}.drawer a{display:flex;justify-content:space-between;padding:18px 0;border-bottom:1px solid var(--line);font:500 19px var(--serif)}.drawer a span{font:11px var(--en);color:var(--gold)}.scrim{position:fixed;z-index:25;inset:0;background:#0d192c77;opacity:0;visibility:hidden;transition:.3s}.scrim.open{opacity:1;visibility:visible}
+.reveal{opacity:0;transform:translateY(20px);transition:.7s}.reveal.visible{opacity:1;transform:none}
+.to-top{position:fixed;right:22px;bottom:22px;z-index:15;width:44px;height:44px;background:white;border:1px solid var(--line);color:var(--navy);opacity:0;visibility:hidden}.to-top.show{opacity:1;visibility:visible}.mobile-bar{display:none}
+@media(max-width:850px){.nav{gap:15px}.business-list{grid-template-columns:1fr}.about{grid-template-columns:1fr;gap:35px}.about-images img:first-child{height:330px}.gallery-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:650px){header{height:66px;padding:0 18px}.nav{display:none}.logo{font-size:24px}.hero{margin-top:69px;height:80svh;min-height:550px}.hero-copy{left:24px;right:22px;top:45%}.hero h1{font-size:34px}.hero p{font-size:10px}.hero-caption{right:20px;bottom:34px}.hero-caption strong{font-size:12px}.hero-tools{left:24px;bottom:30px}.section{padding:70px 20px}.quick{padding:20px 14px}.quick-inner{grid-template-columns:repeat(3,1fr)}.quick-title{grid-column:1/-1;padding-bottom:12px}.quick-link{border-top:1px solid #ded8ce;min-height:67px}.quick-link:nth-child(2),.quick-link:nth-child(5){border-left:0}.intro-row{display:block}.intro-row p{margin-top:13px}.biz{grid-template-columns:36% 64%;min-height:168px}.biz img{min-height:168px}.biz-copy{padding:14px}.biz-copy h3{font-size:14px;margin:6px 0}.biz-copy p{font-size:9px}.biz-copy small{font-size:9px}.more{margin-top:8px}.value-grid{grid-template-columns:repeat(2,1fr)}.value{padding:18px}.gallery-grid{grid-template-columns:1fr 1fr;gap:10px}.gallery-item img{height:130px}.gallery-item div{padding:11px}.gallery-item h3{font-size:12px}.foot-top{display:block}.foot-links{margin-top:28px;gap:18px}.to-top{bottom:78px}.mobile-bar{display:grid;position:fixed;z-index:18;bottom:0;left:0;right:0;height:60px;background:#fffffff2;backdrop-filter:blur(10px);border-top:1px solid var(--line);grid-template-columns:repeat(3,1fr);padding-bottom:env(safe-area-inset-bottom)}.mobile-bar a,.mobile-bar button{border:0;background:transparent;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;color:var(--navy);font-size:9px}.mobile-bar b{font-size:17px;color:var(--gold);font-weight:400}footer{padding-bottom:85px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+/* YUIKAZE horizontal story gallery */
+.gallery{overflow:hidden;background:var(--cream)}
+.gallery-controls{max-width:1100px;margin:0 auto 14px;display:flex;align-items:center;justify-content:space-between}
+.gallery-hint{font:10px var(--en);letter-spacing:.18em;color:var(--gold)}
+.gallery-arrows{display:flex;gap:8px}
+.gallery-arrow{width:42px;height:42px;border:1px solid var(--line);background:#fff;color:var(--navy);font-size:18px;cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.gallery-arrow:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
+.gallery-viewport{max-width:min(1800px,92vw);margin:auto;overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;scrollbar-color:var(--gold) transparent;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;cursor:grab}
+.gallery-viewport:active{cursor:grabbing}
+.gallery-viewport::-webkit-scrollbar{height:5px}
+.gallery-viewport::-webkit-scrollbar-track{background:#e9e5de}
+.gallery-viewport::-webkit-scrollbar-thumb{background:var(--gold)}
+.gallery-track{display:flex;gap:15px;width:max-content;padding-bottom:12px}
+.gallery-item{flex:0 0 clamp(310px,29vw,540px);min-width:0;background:#fff;scroll-snap-align:start;overflow:hidden}
+.gallery-item img{display:block;width:100%;height:clamp(205px,19vw,340px);object-fit:cover;transition:transform .65s}.gallery-item.rakubure-item img{object-fit:contain;padding:28px;background:#fff}
+.gallery-item:hover img{transform:scale(1.035)}
+.gallery-item div{padding:18px 19px 20px}
+.gallery-item small{font:10px var(--en);letter-spacing:.15em;color:var(--gold)}
+.gallery-item h3{font:500 15px/1.7 var(--serif);margin:9px 0 7px}
+.gallery-item p{font-size:11px;line-height:2;color:var(--muted);margin:0;min-height:44px}
+@media(max-width:850px){.gallery-viewport{max-width:none}.gallery-item{flex-basis:clamp(280px,42vw,420px)}.gallery-item img{height:205px}}
+@media(max-width:650px){.gallery-controls{margin-bottom:12px}.gallery-arrow{width:38px;height:38px}.gallery-item{flex-basis:78vw;max-width:330px}.gallery-item img{height:190px}.gallery-item div{padding:15px}.gallery-item h3{font-size:14px}.gallery-item p{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.gallery-item img{transition:none}}
+</style></head><body>
+<div class="topline"></div>
+<header id="header"><a class="logo" href="#top">YUIKAZE<span></span></a><nav class="nav"><a href="#about">ABOUT</a><a href="#business">BUSINESS</a><a href="#values">PHILOSOPHY</a><a href="#company">COMPANY</a><a href="#contact">CONTACT</a></nav><button class="menu" id="menu" aria-label="メニュー"><i></i><i></i></button></header>
+<div class="scrim" id="scrim"></div><nav class="drawer" id="drawer"><div class="en">EXPLORE YUIKAZE</div><a href="#about">私たちについて <span>ABOUT ↗</span></a><a href="#business">事業紹介 <span>BUSINESS ↗</span></a><a href="#values">企業理念 <span>PHILOSOPHY ↗</span></a><a href="#company">会社概要 <span>COMPANY ↗</span></a><a href="#contact">お問い合わせ <span>CONTACT ↗</span></a></nav>
+<main id="top">
+<section class="hero">
+<div class="hero-bg active"><img src="assets/images/yutaka-fieldwork-1.jpg" alt="自然豊かな田園風景"></div>
+<div class="hero-bg"><img src="assets/images/suit-hero-new.jpg" alt="上質なスーツ"></div>
+<div class="hero-bg"><img src="assets/images/cleaning-new-bathroom.jpg" alt="清潔な住空間"></div>
+<div class="hero-copy"><div class="en">WEAVING PEOPLE, CREATING THE FUTURE.</div><h1>人と人を紡ぎ、<br>未来を創る。</h1><p>一つひとつの出会いを、価値あるつながりへ。<br>人・企業・地域とともに、新しい可能性を育てていきます。</p><a class="cta" href="#about">YUIKAZEについて <b>→</b></a></div>
+<div class="hero-tools"><button id="prev">‹</button><span><b id="current">01</b> / 03</span><button id="next">›</button></div><div class="hero-caption"><small>YUIKAZE LLC.</small><strong>人と人を紡ぎ、未来を創る。</strong></div>
+</section>
+<section class="quick"><div class="quick-inner"><div class="quick-title"><div class="en">QUICK ACCESS</div><strong>目的から探す</strong></div><a class="quick-link" href="business/index.html?id=people"><b>♧</b>人材支援</a><a class="quick-link" href="business/index.html?id=marketing"><b>⌁</b>マーケティング</a><a class="quick-link" href="business/index.html?id=cleaning"><b>⌂</b>清掃</a><a class="quick-link" href="business/index.html?id=agriculture"><b>♧</b>農業</a><a class="quick-link" href="business/index.html?id=suit"><b>◇</b>スーツ</a></div></section>
+<section class="section business" id="business"><div class="intro-row reveal"><div><div class="en">OUR BUSINESS</div><h2>事業紹介</h2></div><p>人・企業・地域、それぞれの可能性をつなぐ5つの事業。<br>一つひとつの現場に向き合い、価値あるサービスを届けます。</p></div>
+<div class="business-list">
+<a class="biz reveal" href="business/index.html?id=people"><img src="assets/images/business-career.png" alt="人材育成・採用支援"><div class="biz-copy"><small>01 / PEOPLE & CAREER</small><h3>人材育成・採用支援</h3><p>人材の育成や能力開発、採用活動を支援し、人と組織の可能性をつなぎます。</p><span class="more">VIEW DETAILS <b>→</b></span></div></a>
+<a class="biz reveal" href="business/index.html?id=marketing"><img src="assets/images/digital-hero-visual.jpg" alt="マーケティング・経営支援"><div class="biz-copy"><small>02 / MARKETING & MANAGEMENT</small><h3>マーケティング・経営支援</h3><p>経営課題の整理、マーケティング調査・分析、情報活用を通じて事業を支援します。</p><span class="more">VIEW DETAILS <b>→</b></span></div></a>
+<a class="biz reveal" href="business/index.html?id=cleaning"><img src="assets/images/cleaning-new-bathroom.jpg" alt="清掃・ハウスクリーニング"><div class="biz-copy"><small>03 / CLEANING</small><h3>清掃・ハウスクリーニング</h3><p>住まいから店舗・事務所まで、丁寧な清掃で心地よい空間づくりを支えます。</p><span class="more">VIEW DETAILS <b>→</b></span></div></a>
+<a class="biz reveal" href="business/index.html?id=agriculture"><img src="assets/images/yutaka-hero-team.jpg" alt="農業を通じた地域交流"><div class="biz-copy"><small>04 / AGRICULTURE & COMMUNITY</small><h3>農業・地域コミュニティ</h3><p>自然と人、人と地域をつなぎ、持続可能な未来を育てる活動に取り組みます。</p><span class="more">VIEW DETAILS <b>→</b></span></div></a>
+<a class="biz reveal" href="business/index.html?id=suit"><img src="assets/images/suit-hero-new.jpg" alt="イージーオーダースーツの販売"><div class="biz-copy"><small>05 / EASY ORDER SUIT</small><h3>イージーオーダースーツの販売</h3><p>体型や好みに合わせた一着で、自分らしさと信頼感のある装いをご提案します。</p><span class="more">VIEW DETAILS <b>→</b></span></div></a>
+</div></section>
+<section class="section about" id="about"><div class="reveal"><div class="en">ABOUT YUIKAZE</div><h2>つながりから、<br><span style="color:var(--gold)">可能性は広がる。</span></h2><p>私たちが大切にしているのは、目の前の人と真摯に向き合うこと。</p><p>人の想いに耳を傾け、企業の課題に向き合い、地域の未来をともに考える。一つの出会いが次の出会いを生み、新しい価値へとつながっていく。</p><p>YUIKAZEは、人と人を結び、想いを紡ぎながら、関わるすべての人にとってより良い未来を創造します。</p></div><div class="about-images reveal"><img src="assets/images/yutaka-fieldwork-1.jpg" alt="畑での共同作業"><img src="assets/images/yutaka-community-meal.jpg" alt="地域の人々が集う食卓"></div></section>
+<section class="section values" id="values"><div class="section-title reveal"><div class="en">OUR PHILOSOPHY</div><h2>YUIKAZEが大切にすること</h2><p>事業やサービスの先にある、人と人との信頼を大切にしています。</p></div><div class="value-grid"><article class="value reveal"><b>01</b><h3>人に向き合う</h3><p>一人ひとりの想いや状況を丁寧に受け止めます。</p></article><article class="value reveal"><b>02</b><h3>信頼を積み重ねる</h3><p>小さな約束を守り、誠実な仕事を積み重ねます。</p></article><article class="value reveal"><b>03</b><h3>つながりを生む</h3><p>人・企業・地域の強みや可能性を結びます。</p></article><article class="value reveal"><b>04</b><h3>挑戦を支える</h3><p>新しい一歩を踏み出す人や組織に寄り添います。</p></article><article class="value reveal"><b>05</b><h3>地域と共に歩む</h3><p>地域の自然や人々との関わりを大切にします。</p></article><article class="value reveal"><b>06</b><h3>価値を循環させる</h3><p>三方四方良しの価値が広がる選択を目指します。</p></article></div></section>
+<section class="section gallery" id="scenes"><div class="section-title reveal"><div class="en">OUR SCENES</div><h2>活動と、日々のこと。</h2><p>YUIKAZEの事業の現場と、そこにある想い。</p></div>
+<div class="gallery-controls" aria-label="ギャラリー操作">
+  <span class="gallery-hint">SCROLL TO EXPLORE</span>
+  <div class="gallery-arrows"><button type="button" class="gallery-arrow" id="galleryPrev" aria-label="前の画像へ">←</button><button type="button" class="gallery-arrow" id="galleryNext" aria-label="次の画像へ">→</button></div>
+</div>
+<div class="gallery-viewport" id="galleryViewport" tabindex="0" aria-label="YUIKAZEの活動ギャラリー。左右にスクロールできます。">
+<div class="gallery-track" id="galleryTrack">
+<article class="gallery-item"><img src="assets/images/gallery-01-yutaka-rice-planting-wide.jpg" alt="田植え作業をする人々" loading="lazy"><div><small>AGRICULTURE / FIELD</small><h3>田んぼから、未来を育てる。</h3><p>自然と向き合い、仲間と汗を流す。その積み重ねが、次の世代につながる豊かさを育てる。</p></div></article>
+<article class="gallery-item"><img src="assets/images/gallery-02-yutaka-harvest-closeup.jpg" alt="農作業で収穫に取り組む様子" loading="lazy"><div><small>AGRICULTURE / HARVEST</small><h3>土に触れ、実りを分かち合う。</h3><p>育てる時間も、収穫の喜びも。自然の恵みを人と分かち合うことを大切にする。</p></div></article>
+<article class="gallery-item"><img src="assets/images/gallery-03-yutaka-community.jpg" alt="農業コミュニティの交流" loading="lazy"><div><small>COMMUNITY / CONNECTION</small><h3>人が集まると、笑顔が生まれる。</h3><p>年齢や立場を越えて集い、語り合う。人と人がつながる場を育てていく。</p></div></article>
+<article class="gallery-item"><img src="assets/images/gallery-04-yutaka-market-booth.jpg" alt="野菜を販売するマルシェの様子" loading="lazy"><div><small>FOOD / LOCAL MARKET</small><h3>つくる人と、食べる人をつなぐ。</h3><p>大切に育てた野菜を届ける。地域の中で、食の循環と新しい出会いをつくる。</p></div></article>
+<article class="gallery-item"><img src="assets/images/yutaka-harvest-community-mosaic.webp" alt="顔にモザイク加工を施した稲刈りイベントの集合写真" loading="lazy"><div><small>AGRICULTURE / HARVEST DAY</small><h3>みんなで迎える、収穫のよろこび。</h3><p>一緒に汗を流し、実りを囲む。世代や立場を越えた仲間との時間が、農業の楽しさを広げていく。</p></div></article>
+<article class="gallery-item"><img src="assets/images/yutaka-field-team.jpg" alt="畑で作業する農業コミュニティの仲間たち" loading="lazy"><div><small>AGRICULTURE / TEAMWORK</small><h3>力を合わせて、畑を育てる。</h3><p>一人ではできないことも、仲間となら前に進める。協力しながら育てる時間を大切にする。</p></div></article>
+<article class="gallery-item"><img src="assets/images/yutaka-community-lunch.jpg" alt="農作業のあとに食卓を囲む仲間たち" loading="lazy"><div><small>COMMUNITY / TABLE</small><h3>同じ食卓を囲み、心をつなぐ。</h3><p>作業のあとの食事や何気ない会話。自然と笑顔が生まれる、あたたかな交流の場を育てる。</p></div></article>
+<article class="gallery-item"><img src="assets/images/yutaka-community-meal.jpg" alt="農業コミュニティで食事を楽しむ様子" loading="lazy"><div><small>COMMUNITY / SHARED MEAL</small><h3>食べる時間も、活動の一部。</h3><p>一緒に育てたものを味わい、感じたことを分かち合う。食を通じて人と人がつながっていく。</p></div></article>
+<article class="gallery-item"><img src="assets/images/yutaka-community-walk-new.jpg" alt="自然の中を歩く農業コミュニティの仲間" loading="lazy"><div><small>COMMUNITY / CONNECTION</small><h3>自然の中で、会話がはずむ。</h3><p>畑の外にも広がる仲間とのつながり。歩きながら語り合い、新しい出会いを育てていく。</p></div></article>
+<article class="gallery-item"><img src="assets/images/yutaka-fieldwork-team-close.jpg" alt="田んぼで協力して苗を植える人々" loading="lazy"><div><small>AGRICULTURE / FIELDWORK</small><h3>手を取り合い、未来を植える。</h3><p>同じ場所で同じ作業に向き合う。小さな協力の積み重ねが、地域の豊かさにつながる。</p></div></article>
+<article class="gallery-item"><img src="assets/images/yutaka-rice-planting-1.webp" alt="田植えに取り組む農業体験参加者" loading="lazy"><div><small>AGRICULTURE / RICE PLANTING</small><h3>初めての一歩を、みんなで。</h3><p>土の感触を確かめながら苗を植える。体験を共有することで、自然への関心と仲間の輪が広がる。</p></div></article>
+<article class="gallery-item"><img src="assets/images/yutaka-rice-planting-2.webp" alt="田んぼで苗を植える農業体験の様子" loading="lazy"><div><small>AGRICULTURE / EXPERIENCE</small><h3>一緒に学び、一緒に育つ。</h3><p>経験の有無に関係なく、それぞれのペースで参加できる。学び合える農の時間をつくる。</p></div></article>
+<article class="gallery-item"><img src="assets/images/yutaka-rice-drying.webp" alt="収穫した稲を天日で干す風景" loading="lazy"><div><small>AGRICULTURE / RICE DRYING</small><h3>手間をかける、その先にある実り。</h3><p>収穫して終わりではない。自然の力を借りながら、食卓へ届くまでの工程を大切にする。</p></div></article>
+<article class="gallery-item"><img src="assets/images/yutaka-ricefield.webp" alt="緑に囲まれた田園風景" loading="lazy"><div><small>AGRICULTURE / LANDSCAPE</small><h3>この風景を、次の世代へ。</h3><p>人の営みと自然が重なる田園の風景。地域の環境を守り、未来へつなぐ活動を続ける。</p></div></article>
+<article class="gallery-item"><img src="assets/images/yutaka-vegetables-fresh.webp" alt="収穫したばかりの新鮮な野菜" loading="lazy"><div><small>FOOD / FRESH HARVEST</small><h3>土から届く、季節の恵み。</h3><p>育てる人の手から、食べる人のもとへ。旬の野菜を通じて、地域の食の循環をつくる。</p></div></article>
+<article class="gallery-item"><img src="assets/images/yutaka-yellow-zucchini.webp" alt="収穫した黄色と緑のズッキーニ" loading="lazy"><div><small>FOOD / VEGETABLES</small><h3>野菜の彩りに、育てた人の想い。</h3><p>一つひとつの野菜に、育てた時間が詰まっている。旬のおいしさとともに、その背景も届ける。</p></div></article>
+<article class="gallery-item"><img src="assets/images/gallery-05-cleaning-new-bathroom.jpg" alt="清掃後の浴室" loading="lazy"><div><small>CLEANING / BATHROOM</small><h3>清潔な空間が、毎日を心地よくする。</h3><p>見えにくい汚れにも丁寧に向き合い、安心して過ごせる空間を整える。</p></div></article>
+<article class="gallery-item"><img src="assets/images/gallery-06-cleaning-new-faucet.jpg" alt="水まわりの清掃" loading="lazy"><div><small>CLEANING / DETAIL</small><h3>細部まで、誠実に。</h3><p>小さな部分にも手を抜かない。目の前のお客様に向き合う仕事を積み重ねる。</p></div></article>
+<article class="gallery-item"><img src="assets/images/gallery-07-suit-full-detail.jpg" alt="仕立て上がったオーダースーツ" loading="lazy"><div><small>ORDER SUIT / TAILORING</small><h3>自分らしさを、一着に仕立てる。</h3><p>一人ひとりの想いや好みに寄り添い、その人らしさが伝わる装いを形にする。</p></div></article>
+<article class="gallery-item"><img src="assets/images/gallery-08-suit-model-coat.jpg" alt="スーツを着用したモデル" loading="lazy"><div><small>ORDER SUIT / STYLE</small><h3>装うことから、自信をつくる。</h3><p>袖を通すたびに気持ちが整う。日々に自信を添える一着を届ける。</p></div></article>
+<article class="gallery-item"><img src="assets/images/gallery-09-suit-buttons.jpg" alt="スーツのボタン見本" loading="lazy"><div><small>ORDER SUIT / DETAILS</small><h3>細部にこそ、その人らしさを。</h3><p>生地やボタンなど、細かな選択にも想いを込める。自分だけの一着をともにつくる。</p></div></article>
+<article class="gallery-item"><img src="assets/images/gallery-10-suit-fabric-2.jpg" alt="スーツ生地のサンプル" loading="lazy"><div><small>ORDER SUIT / FABRIC</small><h3>素材との出会いを、楽しむ。</h3><p>色や手触り、風合いを選ぶ時間も大切に。納得できる一着づくりに寄り添う。</p></div></article>
+<article class="gallery-item rakubure-item"><img src="assets/images/rakubure-logo.webp" alt="楽ブレのロゴアイコン" loading="lazy"><div><small>MARKETING / RAKUBURE</small><h3>書類作成を、もっと簡単に。</h3><p>人材紹介会社の書類作成業務を効率化する「楽ブレ」。テクノロジーの力で、目の前の人と向き合う時間を生み出す。</p></div></article>
+</div></section>
+<section class="contact" id="contact"><div class="en">CONTACT</div><h2>つながりから、はじめよう。</h2><p>事業に関するご相談、協業のご提案など、お気軽にお問い合わせください。</p><a href="mailto:info@yuikaze.net">お問い合わせ　→</a></section>
+<section class="section" id="company" style="background:var(--cream);padding-top:65px;padding-bottom:65px"><div class="section-title"><div class="en">COMPANY PROFILE</div><h2>会社概要</h2></div><div style="max-width:820px;margin:auto;border-top:1px solid var(--line)"><div style="display:grid;grid-template-columns:130px 1fr;gap:18px;padding:17px 10px;border-bottom:1px solid var(--line);font-size:12px"><b style="color:var(--gold)">会社名</b><span>合同会社YUIKAZE</span></div><div style="display:grid;grid-template-columns:130px 1fr;gap:18px;padding:17px 10px;border-bottom:1px solid var(--line);font-size:12px"><b style="color:var(--gold)">所在地</b><span>〒103-0026 東京都中央区日本橋兜町16番4号 島田ビル7F</span></div><div style="display:grid;grid-template-columns:130px 1fr;gap:18px;padding:17px 10px;border-bottom:1px solid var(--line);font-size:12px"><b style="color:var(--gold)">事業内容</b><span>人材育成・採用支援／マーケティング・経営支援／清掃・ハウスクリーニング／農業・地域コミュニティ／衣料品等の企画・販売</span></div><div style="display:grid;grid-template-columns:130px 1fr;gap:18px;padding:17px 10px;border-bottom:1px solid var(--line);font-size:12px"><b style="color:var(--gold)">お問い合わせ</b><span>info@yuikaze.net</span></div></div></section>
+</main><footer><div class="foot-top"><div class="foot-brand">YUIKAZE<small>人と人を紡ぎ、未来を創る。</small></div><div class="foot-links"><a href="#about">ABOUT</a><a href="#business">BUSINESS</a><a href="#values">PHILOSOPHY</a><a href="#company">COMPANY</a><a href="#contact">CONTACT</a></div></div><div class="copyright">© 2026 YUIKAZE LLC. ALL RIGHTS RESERVED.</div></footer>
+<button class="to-top" id="topBtn">↑</button><div class="mobile-bar"><a href="#business"><b>⌕</b>事業を見る</a><a href="#contact"><b>✉</b>お問い合わせ</a><button id="mobileMenu"><b>☰</b>メニュー</button></div>
+<script>
+(()=>{const header=document.getElementById('header'),topBtn=document.getElementById('topBtn'),drawer=document.getElementById('drawer'),scrim=document.getElementById('scrim');function menu(open){drawer.classList.toggle('open',open);scrim.classList.toggle('open',open);document.body.style.overflow=open?'hidden':''}document.getElementById('menu').onclick=()=>menu(!drawer.classList.contains('open'));document.getElementById('mobileMenu').onclick=()=>menu(!drawer.classList.contains('open'));scrim.onclick=()=>menu(false);drawer.querySelectorAll('a').forEach(a=>a.onclick=()=>menu(false));window.addEventListener('scroll',()=>{header.classList.toggle('scrolled',scrollY>40);topBtn.classList.toggle('show',scrollY>450)},{passive:true});topBtn.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+const slides=[...document.querySelectorAll('.hero-bg')];let n=0,t;function show(i){slides[n].classList.remove('active');n=(i+slides.length)%slides.length;slides[n].classList.add('active');document.getElementById('current').textContent=String(n+1).padStart(2,'0')}function restart(){clearInterval(t);t=setInterval(()=>show(n+1),6500)}document.getElementById('next').onclick=()=>{show(n+1);restart()};document.getElementById('prev').onclick=()=>{show(n-1);restart()};restart();
+
+// Horizontal gallery: gentle rightward auto-flow, with manual scroll and arrow controls.
+const galleryViewport=document.getElementById('galleryViewport');
+const galleryTrack=document.getElementById('galleryTrack');
+if(galleryViewport&&galleryTrack){
+  const originalCards=Array.from(galleryTrack.children);
+  originalCards.forEach(card=>{
+    const clone=card.cloneNode(true);
+    clone.setAttribute('aria-hidden','true');
+    clone.querySelectorAll('img').forEach(img=>img.setAttribute('alt',''));
+    galleryTrack.appendChild(clone);
+  });
+  let galleryPaused=false;
+  let galleryFrame=0;
+  let lastTime=0;
+  const reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function halfWidth(){return galleryTrack.scrollWidth/2}
+  function normalizeGallery(){
+    const half=halfWidth();
+    if(galleryViewport.scrollLeft<=0) galleryViewport.scrollLeft=half;
+    else if(galleryViewport.scrollLeft>=half*2-galleryViewport.clientWidth) galleryViewport.scrollLeft=half-galleryViewport.clientWidth;
+  }
+  function animateGallery(now){
+    if(!lastTime) lastTime=now;
+    const delta=Math.min(now-lastTime,40);
+    lastTime=now;
+    if(!galleryPaused&&!reducedMotion){
+      galleryViewport.scrollLeft-=delta*0.018;
+      if(galleryViewport.scrollLeft<=0) galleryViewport.scrollLeft=halfWidth();
+    }
+    galleryFrame=requestAnimationFrame(animateGallery);
+  }
+  function startGallery(){
+    if(!reducedMotion){
+      galleryViewport.scrollLeft=halfWidth();
+      galleryFrame=requestAnimationFrame(animateGallery);
+    }
+  }
+  ['mouseenter','focusin','touchstart','pointerdown'].forEach(evt=>galleryViewport.addEventListener(evt,()=>{galleryPaused=true}));
+  ['mouseleave','focusout','touchend','pointerup','pointercancel'].forEach(evt=>galleryViewport.addEventListener(evt,()=>{galleryPaused=false}));
+  galleryViewport.addEventListener('scroll',()=>{normalizeGallery()},{passive:true});
+  function moveGallery(direction){
+    galleryPaused=true;
+    const card=galleryViewport.querySelector('.gallery-item');
+    const distance=card?card.getBoundingClientRect().width+15:320;
+    galleryViewport.scrollBy({left:direction*distance,behavior:'smooth'});
+    window.setTimeout(()=>{galleryPaused=false},1300);
+  }
+  document.getElementById('galleryPrev').addEventListener('click',()=>moveGallery(-1));
+  document.getElementById('galleryNext').addEventListener('click',()=>moveGallery(1));
+  startGallery();
+  window.addEventListener('resize',()=>{if(!galleryPaused)galleryViewport.scrollLeft=halfWidth()},{passive:true});
+}
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));})();
+</script></body></html>
