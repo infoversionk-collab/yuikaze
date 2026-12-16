@@ -39,6 +39,14 @@ header{position:fixed;z-index:20;top:3px;left:0;right:0;height:78px;display:flex
 .values{background:#fff}.value-grid{max-width:1100px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}.value{padding:28px;border:0;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:white;text-align:left;transition:.25s}.value:hover{background:var(--cream)}.value b{font-size:23px;color:var(--gold);font-weight:400}.value h3{font:500 16px var(--serif);margin:12px 0}.value p{font-size:10px;line-height:1.9;color:var(--muted)}
 .gallery{background:var(--cream)}.gallery-grid{max-width:1100px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.gallery-item{background:white}.gallery-item img{width:100%;height:210px;object-fit:cover}.gallery-item div{padding:16px}.gallery-item small{font:10px var(--en);letter-spacing:.15em;color:var(--gold)}.gallery-item h3{font:500 14px var(--serif);margin:8px 0}
 .contact{padding:85px 20px;text-align:center}.contact h2{font:500 clamp(27px,3.5vw,42px) var(--serif);letter-spacing:.1em}.contact p{font-size:11px;color:var(--muted);line-height:2}.contact a{display:inline-block;margin-top:22px;background:var(--navy);color:white;padding:16px 30px;font-size:10px;letter-spacing:.15em}
+.company-profile{display:block!important;background:var(--cream);padding:75px clamp(22px,8vw,115px)!important;visibility:visible!important;opacity:1!important;transform:none!important}
+.company-profile .section-title{margin-bottom:35px}
+.company-table{max-width:820px;margin:0 auto;border-top:1px solid var(--line)}
+.company-row{display:grid;grid-template-columns:150px 1fr;gap:20px;padding:19px 12px;border-bottom:1px solid var(--line);font-size:12px;line-height:2}
+.company-row dt{color:var(--gold);font-weight:600}
+.company-row dd{margin:0;color:var(--ink)}
+@media(max-width:650px){.company-profile{padding:60px 20px!important}.company-row{grid-template-columns:1fr;gap:4px;padding:15px 8px;font-size:11px}}
+
 footer{background:#17243c;color:#fff;padding:48px clamp(24px,8vw,110px) 22px}.foot-top{display:flex;justify-content:space-between;gap:30px;padding-bottom:35px}.foot-brand{font:600 25px var(--en);letter-spacing:.18em}.foot-brand small{display:block;font:11px var(--serif);letter-spacing:.12em;color:#e1d1b3;margin-top:12px}.foot-links{display:flex;gap:25px;flex-wrap:wrap}.foot-links a{font-size:10px;color:#dce0e7}.copyright{border-top:1px solid #ffffff28;padding-top:17px;font:10px var(--en);letter-spacing:.1em;color:#bdc5d0}
 .drawer{position:fixed;z-index:30;inset:0 0 0 auto;width:min(440px,100%);background:white;padding:110px 9% 35px;transform:translateX(105%);transition:.4s;box-shadow:-15px 0 45px #14223b20}.drawer.open{transform:none}.drawer a{display:flex;justify-content:space-between;padding:18px 0;border-bottom:1px solid var(--line);font:500 19px var(--serif)}.drawer a span{font:11px var(--en);color:var(--gold)}.scrim{position:fixed;z-index:25;inset:0;background:#0d192c77;opacity:0;visibility:hidden;transition:.3s}.scrim.open{opacity:1;visibility:visible}
 .reveal{opacity:0;transform:translateY(20px);transition:.7s}.reveal.visible{opacity:1;transform:none}
@@ -133,7 +141,19 @@ footer{background:#17243c;color:#fff;padding:48px clamp(24px,8vw,110px) 22px}.fo
 <article class="gallery-item rakubure-item"><img src="assets/images/rakubure-logo.webp" alt="楽ブレのロゴアイコン" loading="lazy"><div><small>MARKETING / RAKUBURE</small><h3>書類作成を、もっと簡単に。</h3><p>人材紹介会社の書類作成業務を効率化する「楽ブレ」。テクノロジーの力で、目の前の人と向き合う時間を生み出す。</p></div></article>
 </div></section>
 <section class="contact" id="contact"><div class="en">CONTACT</div><h2>つながりから、はじめよう。</h2><p>事業に関するご相談、協業のご提案など、お気軽にお問い合わせください。</p><a href="contact/index.html">お問い合わせ　→</a></section>
-<section class="section" id="company" style="background:var(--cream);padding-top:65px;padding-bottom:65px"><div class="section-title"><div class="en">COMPANY PROFILE</div><h2>会社概要</h2></div><div style="max-width:820px;margin:auto;border-top:1px solid var(--line)"><div style="display:grid;grid-template-columns:130px 1fr;gap:18px;padding:17px 10px;border-bottom:1px solid var(--line);font-size:12px"><b style="color:var(--gold)">会社名</b><span>合同会社YUIKAZE</span></div><div style="display:grid;grid-template-columns:130px 1fr;gap:18px;padding:17px 10px;border-bottom:1px solid var(--line);font-size:12px"><b style="color:var(--gold)">所在地</b><span>〒103-0026 東京都中央区日本橋兜町16番4号 島田ビル7F</span></div><div style="display:grid;grid-template-columns:130px 1fr;gap:18px;padding:17px 10px;border-bottom:1px solid var(--line);font-size:12px"><b style="color:var(--gold)">事業内容</b><span>人材育成・採用支援／マーケティング・経営支援／清掃・ハウスクリーニング／農業・地域コミュニティ／衣料品等の企画・販売</span></div><div style="display:grid;grid-template-columns:130px 1fr;gap:18px;padding:17px 10px;border-bottom:1px solid var(--line);font-size:12px"><b style="color:var(--gold)">お問い合わせ</b><span>info@yuikaze.net</span></div></div></section>
+<section class="section company-profile" id="company" aria-labelledby="company-title">
+  <div class="section-title">
+    <div class="en">COMPANY PROFILE</div>
+    <h2 id="company-title">会社概要</h2>
+  </div>
+  <dl class="company-table">
+    <div class="company-row"><dt>会社名</dt><dd>合同会社YUIKAZE</dd></div>
+    <div class="company-row"><dt>所在地</dt><dd>〒103-0026 東京都中央区日本橋兜町16番4号 島田ビル7F</dd></div>
+    <div class="company-row"><dt>事業内容</dt><dd>人材育成・採用支援／マーケティング・経営支援／清掃・ハウスクリーニング／農業・地域コミュニティ／衣料品等の企画・販売</dd></div>
+    <div class="company-row"><dt>お問い合わせ</dt><dd><a href="mailto:info@yuikaze.net">info@yuikaze.net</a></dd></div>
+    <div class="company-row"><dt>Webサイト</dt><dd><a href="https://yuikaze.net" target="_blank" rel="noopener noreferrer">https://yuikaze.net</a></dd></div>
+  </dl>
+</section>
 </main><footer><div class="foot-top"><div class="foot-brand">YUIKAZE<small>人と人を紡ぎ、未来を創る。</small></div><div class="foot-links"><a href="#about">ABOUT</a><a href="#values">PHILOSOPHY</a><a href="#business">BUSINESS</a><a href="#scenes">OUR SCENES</a><a href="#contact">CONTACT</a><a href="#company">COMPANY PROFILE</a></div></div><div class="copyright">© 2026 YUIKAZE LLC. ALL RIGHTS RESERVED.</div></footer>
 <button class="to-top" id="topBtn">↑</button><div class="mobile-bar"><a href="#business"><b>⌕</b>事業を見る</a><a href="#contact"><b>✉</b>お問い合わせ</a><button id="mobileMenu"><b>☰</b>メニュー</button></div>
 <script>
