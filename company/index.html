@@ -19,13 +19,7 @@
 .topline{height:4px;background:linear-gradient(90deg,var(--teal),#d6c28f,var(--gold))}
 header.site-header{position:relative;z-index:50;min-height:76px;padding:0 clamp(20px,5vw,76px);display:flex;align-items:center;justify-content:space-between;gap:28px;border-bottom:1px solid #eee;background:rgba(255,255,255,.98)}
 .logo{display:flex;align-items:center;flex:0 0 220px;width:220px;max-width:25vw;text-decoration:none}.logo img{display:block;width:100%;height:auto;object-fit:contain}
-.nav{display:flex;flex:1;justify-content:flex-end;gap:clamp(14px,2.2vw,30px);align-items:center}
-.nav a{text-decoration:none;white-space:nowrap;font:11px Georgia,serif;letter-spacing:.13em;color:#52554f;transition:color .2s}
-.nav a:hover,.nav a[aria-current="page"]{color:var(--gold)}
-.drawer-inner{display:none}
-.drawer-close{display:none}
-.mobile-nav-toggle{display:none;flex:0 0 42px;width:42px;height:40px;border:1px solid var(--line);background:#fff;color:var(--ink);align-items:center;justify-content:center;flex-direction:column;gap:5px;cursor:pointer}
-.mobile-nav-toggle span{display:block;width:18px;height:1px;background:var(--ink);transition:transform .2s,opacity .2s}
+.nav{display:flex;flex:1;justify-content:flex-end;gap:clamp(14px,2.2vw,30px);align-items:center}.nav a{text-decoration:none;white-space:nowrap;font:11px Georgia,serif;letter-spacing:.13em;color:#52554f;transition:color .2s}.nav a:hover,.nav a[aria-current="page"]{color:var(--gold)}
 .hero{min-height:270px;display:flex;align-items:center;padding:60px max(8vw,28px);position:relative;overflow:hidden;background:linear-gradient(105deg,rgba(255,255,255,.95),rgba(255,255,255,.65)),url('../assets/images/yutaka-ricefield.webp') center 45%/cover}
 .hero:after{content:"";position:absolute;width:65vw;height:120px;border-top:1px solid var(--gold);border-radius:50%;right:-10vw;bottom:-70px;transform:rotate(-8deg)}
 .eyebrow{font:12px Georgia,serif;letter-spacing:.25em;color:#9a7b3d}.hero h1{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;font-size:clamp(38px,5vw,58px);font-weight:500;letter-spacing:.12em;margin:8px 0}.hero p{margin:0;color:#555;font-size:14px;letter-spacing:.08em}
@@ -52,37 +46,19 @@ footer{background:#303a35;color:#fff;padding:34px 6%;display:flex;justify-conten
   .form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}
   .contact{padding:62px 0 75px}.footlinks{gap:14px}
 }
+.mobile-nav-toggle{display:none;flex:0 0 42px;width:42px;height:40px;border:1px solid var(--line);background:#fff;color:var(--ink);align-items:center;justify-content:center;flex-direction:column;gap:5px;cursor:pointer}
+.mobile-nav-toggle span{display:block;width:18px;height:1px;background:var(--ink);transition:transform .2s,opacity .2s}
 @media(max-width:650px){
-  header.site-header{min-height:64px;padding:0 5%;z-index:120}
+  header.site-header{min-height:64px;padding:0 5%;z-index:50}
   .logo{flex:0 1 175px;width:175px;max-width:58vw}
-  .mobile-nav-toggle{display:flex;position:relative;z-index:122}
-  .nav{display:none}
-  .nav.is-open{
-    display:block;position:fixed;z-index:121;inset:0;width:100%;height:100dvh;
-    overflow-y:auto;background:#fff;padding:0 9% 60px;
-  }
-  .drawer-inner{display:block;width:100%;max-width:680px;margin:0 auto;padding-top:clamp(128px,15.5vh,170px)}
-  .drawer-heading{font:500 12px Georgia,serif;letter-spacing:.28em;color:#dfcfad;margin:0 0 24px}
-  .nav .drawer-inner a{
-    display:flex;align-items:center;justify-content:space-between;gap:12px;
-    width:100%;min-height:74px;padding:20px 0;border-bottom:1px solid #e8e2d8;
-    color:#292b29;text-decoration:none;white-space:normal;
-  }
-  .nav .drawer-inner a span{
-    font-family:"Yu Mincho","Hiragino Mincho ProN",serif;font-size:clamp(19px,5.4vw,25px);
-    letter-spacing:.02em;line-height:1.5;
-  }
-  .nav .drawer-inner a small{
-    flex:0 0 auto;font:12px Georgia,serif;letter-spacing:.02em;color:#a99470;white-space:nowrap;
-  }
-  .nav .drawer-inner a[aria-current="page"] span{color:#292b29}
-  .drawer-close{
-    display:block;position:fixed;top:26px;right:7%;z-index:123;width:42px;height:42px;
-    border:0;background:transparent;color:#a99470;font:300 32px/1 Georgia,serif;cursor:pointer;
-  }
+  .mobile-nav-toggle{display:flex}
+  .nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;padding:10px 6% 16px;border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(0,0,0,.08);flex-direction:column;align-items:stretch;gap:0}
+  .nav.is-open{display:flex}
+  .nav a{display:block;width:100%;padding:13px 0;font-size:11px;letter-spacing:.14em;border-bottom:1px solid #eee}
+  .nav a:last-child{border-bottom:0}
   .hero h1{font-size:36px}.section-head h2{font-size:27px}
 }
-@media(min-width:651px){.mobile-nav-toggle{display:none}.drawer-close{display:none!important}}
+@media(min-width:651px){.mobile-nav-toggle{display:none}}
 @media(prefers-reduced-motion:reduce){.nav,.nav a,.mobile-nav-toggle span{transition:none}}
 </style>
 </head>
@@ -93,16 +69,12 @@ footer{background:#303a35;color:#fff;padding:34px 6%;display:flex;justify-conten
     <img src="../assets/images/yuikaze-logo-gold-aqua.png" alt="YUIKAZE">
   </a>
   <nav class="nav" id="siteNav" aria-label="メインナビゲーション">
-    <div class="drawer-inner">
-      <div class="drawer-heading">EXPLORE YUIKAZE</div>
-      <a href="../index.html#about"><span>私たちについて</span><small>ABOUT ↗</small></a>
-      <a href="../index.html#values"><span>YUIKAZEの思い</span><small>PHILOSOPHY ↗</small></a>
-      <a href="../index.html#business"><span>事業内容</span><small>BUSINESS ↗</small></a>
-      <a href="../index.html#scenes"><span>活動風景</span><small>OUR SCENES ↗</small></a>
-      <a href="../contact/index.html"><span>お問い合わせ</span><small>CONTACT ↗</small></a>
-      <a href="#company" aria-current="page"><span>会社概要</span><small>COMPANY PROFILE ↗</small></a>
-    </div>
-    <button class="drawer-close" type="button" aria-label="メニューを閉じる">×</button>
+    <a href="../index.html#about">ABOUT</a>
+    <a href="../index.html#values">PHILOSOPHY</a>
+    <a href="../index.html#business">BUSINESS</a>
+    <a href="../index.html#scenes">OUR SCENES</a>
+    <a href="#company" aria-current="page">COMPANY</a>
+    <a href="../contact/index.html">CONTACT</a>
   </nav>
   <button class="mobile-nav-toggle" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="siteNav">
     <span></span><span></span><span></span>
@@ -143,7 +115,6 @@ footer{background:#303a35;color:#fff;padding:34px 6%;display:flex;justify-conten
   const header=document.querySelector('.site-header');
   const btn=document.querySelector('.mobile-nav-toggle');
   const nav=document.querySelector('#siteNav');
-  const closeBtn=document.querySelector('.drawer-close');
   if(!header||!btn||!nav)return;
 
   const closeMenu=()=>{
@@ -151,29 +122,27 @@ footer{background:#303a35;color:#fff;padding:34px 6%;display:flex;justify-conten
     btn.setAttribute('aria-expanded','false');
     btn.setAttribute('aria-label','メニューを開く');
     btn.innerHTML='<span></span><span></span><span></span>';
-    document.body.style.overflow='';
-  };
-
-  const openMenu=()=>{
-    nav.classList.add('is-open');
-    btn.setAttribute('aria-expanded','true');
-    btn.setAttribute('aria-label','メニューを閉じる');
-    btn.innerHTML='×';
-    document.body.style.overflow='hidden';
   };
 
   btn.addEventListener('click',()=>{
-    if(nav.classList.contains('is-open'))closeMenu();
-    else openMenu();
+    const isOpen=nav.classList.toggle('is-open');
+    btn.setAttribute('aria-expanded',String(isOpen));
+    btn.setAttribute('aria-label',isOpen?'メニューを閉じる':'メニューを開く');
+    btn.innerHTML=isOpen?'×':'<span></span><span></span><span></span>';
   });
 
-  if(closeBtn)closeBtn.addEventListener('click',closeMenu);
   nav.addEventListener('click',event=>{
     if(event.target.closest('a'))closeMenu();
   });
+
   document.addEventListener('keydown',event=>{
     if(event.key==='Escape')closeMenu();
   });
+
+  document.addEventListener('click',event=>{
+    if(!header.contains(event.target))closeMenu();
+  });
+
   window.addEventListener('resize',()=>{
     if(window.innerWidth>650)closeMenu();
   });
