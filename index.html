@@ -48,7 +48,17 @@ header{position:fixed;z-index:20;top:3px;left:0;right:0;height:78px;display:flex
 @media(max-width:650px){.company-profile{padding:60px 20px!important}.company-row{grid-template-columns:1fr;gap:4px;padding:15px 8px;font-size:11px}}
 
 footer{background:#17243c;color:#fff;padding:48px clamp(24px,8vw,110px) 22px}.foot-top{display:flex;justify-content:space-between;gap:30px;padding-bottom:35px}.foot-brand{font:600 25px var(--en);letter-spacing:.18em}.foot-brand small{display:block;font:11px var(--serif);letter-spacing:.12em;color:#e1d1b3;margin-top:12px}.foot-links{display:flex;gap:25px;flex-wrap:wrap}.foot-links a{font-size:10px;color:#dce0e7}.copyright{border-top:1px solid #ffffff28;padding-top:17px;font:10px var(--en);letter-spacing:.1em;color:#bdc5d0}
-.drawer{position:fixed;z-index:30;inset:0 0 0 auto;width:min(440px,100%);background:white;padding:110px 9% 35px;transform:translateX(105%);transition:.4s;box-shadow:-15px 0 45px #14223b20}.drawer.open{transform:none}.drawer a{display:flex;justify-content:space-between;padding:18px 0;border-bottom:1px solid var(--line);font:500 19px var(--serif)}.drawer a span{font:11px var(--en);color:var(--gold)}.scrim{position:fixed;z-index:25;inset:0;background:#0d192c77;opacity:0;visibility:hidden;transition:.3s}.scrim.open{opacity:1;visibility:visible}
+.drawer{position:fixed;z-index:30;inset:0 0 0 auto;width:min(560px,100%);height:100dvh;overflow-y:auto;background:#fff;padding:0 8% 55px;transform:translateX(105%);visibility:hidden;transition:transform .38s ease,visibility .38s;box-shadow:-15px 0 45px #14223b20}
+.drawer.open{transform:translateX(0);visibility:visible}
+.drawer .en{padding-top:clamp(125px,15vh,165px);margin:0 0 24px;font:500 12px var(--en);letter-spacing:.28em;color:#dfcfad}
+.drawer a{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:74px;padding:20px 0;border-bottom:1px solid #e8e2d8;font:500 12px var(--en);letter-spacing:.02em;color:#a99470}
+.drawer a .jp{font:500 clamp(19px,3vw,25px)/1.5 var(--serif);letter-spacing:.02em;color:var(--ink)}
+.drawer a:hover .jp{color:var(--gold)}
+.drawer-close{position:absolute;top:24px;right:7%;width:42px;height:42px;border:0;background:transparent;color:#a99470;font:300 34px/1 var(--en);cursor:pointer}
+.scrim{position:fixed;z-index:25;inset:0;background:#0d192c55;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+.scrim.open{opacity:1;visibility:visible}
+.menu{position:relative;z-index:35}
+@media(max-width:650px){.drawer{width:100%;padding-left:9%;padding-right:9%}.drawer .en{padding-top:clamp(125px,15vh,165px)}.drawer a .jp{font-size:clamp(20px,5.4vw,25px)}}
 .reveal{opacity:0;transform:translateY(20px);transition:.7s}.reveal.visible{opacity:1;transform:none}
 .to-top{position:fixed;right:22px;bottom:22px;z-index:15;width:44px;height:44px;background:white;border:1px solid var(--line);color:var(--navy);opacity:0;visibility:hidden}.to-top.show{opacity:1;visibility:visible}.mobile-bar{display:none}
 @media(max-width:850px){.nav{gap:15px}.business-list{grid-template-columns:1fr}.about{grid-template-columns:1fr;gap:35px}.about-images img:first-child{height:330px}.gallery-grid{grid-template-columns:repeat(2,1fr)}}
@@ -80,8 +90,18 @@ footer{background:#17243c;color:#fff;padding:48px clamp(24px,8vw,110px) 22px}.fo
 @media(prefers-reduced-motion:reduce){.gallery-item img{transition:none}}
 </style></head><body>
 <div class="topline"></div>
-<header id="header"><a class="logo" href="#top" aria-label="YUIKAZE ホーム"><img src="assets/images/yuikaze-logo-gold-aqua.png" alt="YUIKAZE"></a><nav class="nav"><a href="#about">ABOUT</a><a href="#values">PHILOSOPHY</a><a href="#business">BUSINESS</a><a href="#scenes">OUR SCENES</a><a href="/company/index.html">COMPANY PROFILE</a><a href="#contact">CONTACT</a></nav><button class="menu" id="menu" aria-label="メニュー"><i></i><i></i></button></header>
-<div class="scrim" id="scrim"></div><nav class="drawer" id="drawer"><div class="en">EXPLORE YUIKAZE</div><a href="#about">私たちについて <span>ABOUT ↗</span></a><a href="#values">YUIKAZEの思い <span>PHILOSOPHY ↗</span></a><a href="#business">事業内容 <span>BUSINESS ↗</span></a><a href="#scenes">活動風景 <span>OUR SCENES ↗</span></a><a href="/company/index.html">会社概要 <span>COMPANY PROFILE ↗</span></a><a href="#contact">お問い合わせ <span>CONTACT ↗</span></a></nav>
+<header id="header"><a class="logo" href="#top" aria-label="YUIKAZE ホーム"><img src="assets/images/yuikaze-logo-gold-aqua.png" alt="YUIKAZE"></a><nav class="nav" aria-label="メインナビゲーション"><a href="#about">ABOUT</a><a href="#values">PHILOSOPHY</a><a href="#business">BUSINESS</a><a href="#scenes">OUR SCENES</a><a href="/company/index.html">COMPANY PROFILE</a><a href="#contact">CONTACT</a></nav><button class="menu" id="menu" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="drawer"><i></i><i></i></button></header>
+<div class="scrim" id="scrim"></div>
+<nav class="drawer" id="drawer" aria-label="サイトメニュー" aria-hidden="true">
+  <div class="en">EXPLORE YUIKAZE</div>
+  <a href="#about"><span class="jp">私たちについて</span><span>ABOUT ↗</span></a>
+  <a href="#values"><span class="jp">YUIKAZEの思い</span><span>PHILOSOPHY ↗</span></a>
+  <a href="#business"><span class="jp">事業内容</span><span>BUSINESS ↗</span></a>
+  <a href="#scenes"><span class="jp">活動風景</span><span>OUR SCENES ↗</span></a>
+  <a href="/company/index.html"><span class="jp">会社概要</span><span>COMPANY PROFILE ↗</span></a>
+  <a href="#contact"><span class="jp">問い合わせ</span><span>CONTACT ↗</span></a>
+  <button class="drawer-close" id="drawerClose" type="button" aria-label="メニューを閉じる">×</button>
+</nav>
 <main id="top">
 <section class="hero" aria-label="YUIKAZEの活動紹介">
 <div class="hero-bg active" data-caption="人が集い、つながる。"><img src="assets/images/hero-yutaka-community-real.webp" alt="農業コミュニティの仲間たち" fetchpriority="high"></div>
@@ -144,7 +164,7 @@ footer{background:#17243c;color:#fff;padding:48px clamp(24px,8vw,110px) 22px}.fo
 </main><footer><div class="foot-top"><div class="foot-brand">YUIKAZE<small>人と人を紡ぎ、未来を創る。</small></div><div class="foot-links"><a href="#about">ABOUT</a><a href="#values">PHILOSOPHY</a><a href="#business">BUSINESS</a><a href="#scenes">OUR SCENES</a><a href="/company/index.html">COMPANY PROFILE</a><a href="#contact">CONTACT</a></div></div><div class="copyright">© 2026 YUIKAZE LLC. ALL RIGHTS RESERVED.</div></footer>
 <button class="to-top" id="topBtn">↑</button><div class="mobile-bar"><a href="#business"><b>⌕</b>事業を見る</a><a href="#contact"><b>✉</b>お問い合わせ</a><button id="mobileMenu"><b>☰</b>メニュー</button></div>
 <script>
-(()=>{const header=document.getElementById('header'),topBtn=document.getElementById('topBtn'),drawer=document.getElementById('drawer'),scrim=document.getElementById('scrim');function menu(open){drawer.classList.toggle('open',open);scrim.classList.toggle('open',open);document.body.style.overflow=open?'hidden':''}document.getElementById('menu').onclick=()=>menu(!drawer.classList.contains('open'));document.getElementById('mobileMenu').onclick=()=>menu(!drawer.classList.contains('open'));scrim.onclick=()=>menu(false);drawer.querySelectorAll('a').forEach(a=>a.onclick=()=>menu(false));window.addEventListener('scroll',()=>{header.classList.toggle('scrolled',scrollY>40);topBtn.classList.toggle('show',scrollY>450)},{passive:true});topBtn.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+(()=>{const header=document.getElementById('header'),topBtn=document.getElementById('topBtn'),drawer=document.getElementById('drawer'),scrim=document.getElementById('scrim'),menuBtn=document.getElementById('menu'),closeBtn=document.getElementById('drawerClose');function menu(open){drawer.classList.toggle('open',open);scrim.classList.toggle('open',open);drawer.setAttribute('aria-hidden',String(!open));menuBtn.setAttribute('aria-expanded',String(open));menuBtn.setAttribute('aria-label',open?'メニューを閉じる':'メニューを開く');document.body.style.overflow=open?'hidden':''}menuBtn.onclick=()=>menu(!drawer.classList.contains('open'));document.getElementById('mobileMenu').onclick=()=>menu(!drawer.classList.contains('open'));closeBtn.onclick=()=>menu(false);scrim.onclick=()=>menu(false);drawer.querySelectorAll('a').forEach(a=>a.onclick=()=>menu(false));document.addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});window.addEventListener('scroll',()=>{header.classList.toggle('scrolled',scrollY>40);topBtn.classList.toggle('show',scrollY>450)},{passive:true});topBtn.onclick=()=>scrollTo({top:0,behavior:'smooth'});
 const slides=[...document.querySelectorAll('.hero-bg')];
 const currentEl=document.getElementById('current'),totalEl=document.getElementById('total');
 const captionEl=document.getElementById('heroCaptionText'),progressBar=document.getElementById('heroProgressBar');
